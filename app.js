@@ -1,1 +1,0 @@
-const ISSUER="GBD4BLJSW7NEQ2GQNIGHUZQ27QNX3FSHCEO4YBHWADLJI7RBQ63VMFFX";document.getElementById("year").textContent=new Date().getFullYear();document.getElementById("copy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(ISSUER);document.getElementById("copy").textContent="Copied";}catch{document.getElementById("copy").textContent="Unavailable";}});
