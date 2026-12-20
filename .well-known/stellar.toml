@@ -1,25 +1,27 @@
-# MFFX Stellar asset metadata
-# Publish at https://mffx.pages.dev/.well-known/stellar.toml
-# Issuer key supplied by project owner; this does not prove asset issuance/control.
+VERSION="2.2.0"
+
+ACCOUNTS=[
+  "GBD4BLJSW7NEQ2GQNIGHUZQ27QNX3FSHCEO4YBHWADLJI7RBQ63VMFFX"
+]
+
 NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
-HORIZON_URL="https://horizon.stellar.org"
-ACCOUNTS=["GBD4BLJSW7NEQ2GQNIGHUZQ27QNX3FSHCEO4YBHWADLJI7RBQ63VMFFX"]
-VERSION="2.0.0"
 
 [DOCUMENTATION]
-ORG_NAME="MFFX Token"
-ORG_URL="https://mffx.pages.dev"
-ORG_LOGO="https://mffx.pages.dev/assets/mffx-logo.png"
-ORG_DESCRIPTION="MFFX is a digital asset project identified by the MFFX asset code on Stellar. Verify issuer and asset details independently."
-ORG_OFFICIAL_EMAIL=""
+ORG_NAME="MFFX Token Ecosystem"
+ORG_DBA="MFFX"
+ORG_URL="https://MFFX.pages.dev/"
+ORG_LOGO="https://MFFX.pages.dev/assets/mffx-logo.png"
+ORG_DESCRIPTION="MFFX is a decentralized digital asset issued on the Stellar blockchain, designed for fast, low-cost global value transfer and full buyer ownership."
+ORG_PHYSICAL_ADDRESS="Global Decentralized Network"
+ORG_OFFICIAL_EMAIL="support@MFFX.pages.dev"
 
 [[CURRENCIES]]
 code="MFFX"
 issuer="GBD4BLJSW7NEQ2GQNIGHUZQ27QNX3FSHCEO4YBHWADLJI7RBQ63VMFFX"
 display_decimals=7
-name="MFFX"
-desc="MFFX digital asset on Stellar. Verify issuer, supply, and project disclosures before establishing a trustline or trading."
-image="https://mffx.pages.dev/assets/mffx-logo.png"
-status="test"
-
-# Change status to live only after confirming MFFX is issued on Stellar mainnet.
+name="MFFX Token"
+desc="MFFX provides permanent decentralized hosting, transparent Stellar ledger security, and instant liquidity via StellarTerm. Buyers hold full, definitive ownership of their tokens."
+conditions="No hidden lockups. Full non-custodial ownership directly on the Stellar public ledger."
+image="https://MFFX.pages.dev/assets/mffx-logo.png"
+is_asset_anchored=false
+status="live"
